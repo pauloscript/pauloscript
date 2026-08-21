@@ -1,6 +1,11 @@
-- 👋 Hi, I’m @pauloscript
-- 👀 I’m interested in data and more data
-- 🌱 I’m currently learning SQL Server, Data Analysis and other things
+Data Analyst | Business Intelligence | SQL | Python
+
+I work with data analysis, SQL, business intelligence and automation,
+with a software development background that allows me to approach
+data problems from both analytical and technical perspectives.
+
+Main stack:
+SQL • PostgreSQL • SQL Server • Python • Pandas • Excel • Power BI
 
 <!---
 pauloscript/pauloscript is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
